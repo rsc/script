@@ -956,7 +956,7 @@ func Stderr() Cmd {
 	return Command(
 		CmdUsage{
 			Summary: "find lines in the stderr buffer that match a pattern",
-			Args:    matchUsage + " file",
+			Args:    matchUsage,
 			Detail: []string{
 				"The command succeeds if at least one match (or the exact count, if given) is found.",
 				"The -q flag suppresses printing of matches.",
@@ -973,7 +973,7 @@ func Stdout() Cmd {
 	return Command(
 		CmdUsage{
 			Summary: "find lines in the stdout buffer that match a pattern",
-			Args:    matchUsage + " file",
+			Args:    matchUsage,
 			Detail: []string{
 				"The command succeeds if at least one match (or the exact count, if given) is found.",
 				"The -q flag suppresses printing of matches.",
